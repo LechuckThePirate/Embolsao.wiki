@@ -1,0 +1,1 @@
+Embolsao!! · [CurseForge](https://www.curseforge.com/wow/addons/embolsao) · [GitHub](https://github.com/LechuckThePirate/Embolsao) · [Issues / Incidencias](https://github.com/LechuckThePirate/Embolsao/issues)
